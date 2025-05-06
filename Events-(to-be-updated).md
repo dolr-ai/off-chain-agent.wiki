@@ -1,7 +1,7 @@
-Refer this for now for all events - https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/main/ssr/src/utils/src/event_streaming/events.rs
+Refer this (for now) for all events - https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/main/ssr/src/utils/src/event_streaming/events.rs
 
 
-Events List
+### Events List
 ```
 pub enum AnalyticsEvent {
     VideoWatched(VideoWatched),
@@ -35,7 +35,7 @@ pub enum AnalyticsEvent {
 ```
 
 
-URL - https://icp-off-chain-agent.fly.dev/swagger-ui/
+**URL** - https://icp-off-chain-agent.fly.dev/swagger-ui/
 
 ## VideoDurationWatched
 
