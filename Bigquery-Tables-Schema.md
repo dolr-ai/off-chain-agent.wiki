@@ -2,4 +2,11 @@
 
 Main events table
 
-Check the events section for event schema 
+Events schema - https://github.com/dolr-ai/off-chain-agent/wiki/Events-Schema
+
+Table schema 
+- event : event name
+- params : schema as outlined in https://github.com/dolr-ai/off-chain-agent/wiki/Events-Schema
+- timestamp
+
+
