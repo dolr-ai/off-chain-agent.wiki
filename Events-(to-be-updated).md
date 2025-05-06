@@ -1,3 +1,40 @@
+Refer this for now for all events - https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/main/ssr/src/utils/src/event_streaming/events.rs
+
+
+Events List
+```
+pub enum AnalyticsEvent {
+    VideoWatched(VideoWatched),
+    LikeVideo(LikeVideo),
+    ShareVideo(ShareVideo),
+    VideoUploadInitiated(VideoUploadInitiated),
+    VideoUploadUploadButtonClicked(VideoUploadUploadButtonClicked),
+    VideoUploadVideoSelected(VideoUploadVideoSelected),
+    VideoUploadUnsuccessful(VideoUploadUnsuccessful),
+    VideoUploadSuccessful(VideoUploadSuccessful),
+    Refer(Refer),
+    ReferShareLink(ReferShareLink),
+    LoginSuccessful(LoginSuccessful),
+    LoginMethodSelected(LoginMethodSelected),
+    LoginJoinOverlayViewed(LoginJoinOverlayViewed),
+    LoginCta(LoginCta),
+    LogoutClicked(LogoutClicked),
+    LogoutConfirmation(LogoutConfirmation),
+    ErrorEvent(ErrorEvent),
+    ProfileViewVideo(ProfileViewVideo),
+    TokenCreationStarted(TokenCreationStarted),
+    TokenCreationCompleted(TokenCreationCompleted),
+    TokenCreationFailed(TokenCreationFailed),
+    TokensClaimedFromNeuron(TokensClaimedFromNeuron),
+    TokensTransferred(TokensTransferred),
+    PageVisit(PageVisit),
+    CentsAdded(CentsAdded),
+    CentsWithdrawn(CentsWithdrawn),
+    TokenPumpedDumped(TokenPumpedDumped),
+}
+```
+
+
 URL - https://icp-off-chain-agent.fly.dev/swagger-ui/
 
 ## VideoDurationWatched
