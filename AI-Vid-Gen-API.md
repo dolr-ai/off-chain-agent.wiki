@@ -46,6 +46,8 @@ Response
 
 Hit rate limit canister for status - h2jgv-ayaaa-aaaas-qbh4a-cai
 
+This needs to be polled every few secs for the status. mweb does it every 15 secs for now.
+
 https://github.com/dolr-ai/yral-common/blob/712bb43671cab28df4171f049197ebc9a66e28b7/canisters-client/did/rate_limits.did#L92
 
 Request
