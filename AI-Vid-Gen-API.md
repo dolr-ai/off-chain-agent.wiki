@@ -69,4 +69,22 @@ pub enum VideoGenRequestStatus {
 }
 ```
 
+======================
+
+
+SATS balance endpoint - https://github.com/dolr-ai/yral-backend-cloudflare-workers/wiki/HON-worker-APIs#balance-info-v2
+
+DOLR balance endpoint (icrc api) - check https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/db11e4171b24c5a9a204f4d5e1e2792791311c5a/ssr/src/page/src/upload/ai/token_balance.rs#L21
+
+
+
+
+
+
+
+
+
+
+
+
 
