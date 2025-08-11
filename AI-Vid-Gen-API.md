@@ -1,6 +1,10 @@
 
+Provider Prod List - https://pr-261-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/get_providers
 
-Link - https://icp-off-chain-agent.fly.dev/swagger-ui/#/VideoGen/generate_video_with_identity
+Provider Internal List - https://pr-261-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/get_providers_all
+
+
+Generation Link - https://pr-261-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/generate_video_with_identity_v2
 
 - Schema with values of different moddels can be checked above. Although allowed values need to be checked using VideoModel below. 
 
@@ -8,24 +12,26 @@ Link - https://icp-off-chain-agent.fly.dev/swagger-ui/#/VideoGen/generate_video_
 {
   "delegated_identity": {},
   "request": {
-    "data": {
-      "aspect_ratio": "16:9",
-      "duration_seconds": 1073741824,
-      "generate_audio": true,
-      "image": null,
-      "negative_prompt": "string",
-      "prompt": "string"
+    "aspect_ratio": null,
+    "duration_seconds": 5,
+    "extra_params": {
+      "additionalProp1": "string",
+      "additionalProp2": "string",
+      "additionalProp3": "string"
     },
-    "provider": "Veo3",
+    "generate_audio": true,
+    "image": null,
+    "model_id": "veo3",
+    "negative_prompt": "blurry, low quality",
+    "prompt": "A cat playing piano in a jazz club",
+    "resolution": null,
+    "seed": 42,
     "token_type": "Sats",
     "user_id": "xkbqi-2qaaa-aaaah-qbpqq-cai"
   }
 }
 ```
 
-Rust client bindings if required for FFI - https://github.com/dolr-ai/yral-common/blob/master/videogen-common/src/client.rs
-
-video model rust which shows model inputs - https://github.com/dolr-ai/yral-common/blob/master/videogen-common/src/video_model.rs
 
 ==========
 
@@ -71,6 +77,7 @@ pub enum VideoGenRequestStatus {
 
 ======================
 
+Balance endpoints : 
 
 SATS balance endpoint - https://github.com/dolr-ai/yral-backend-cloudflare-workers/wiki/HON-worker-APIs#balance-info-v2
 
