@@ -48,6 +48,17 @@ Response
 }
 ```
 
+
+
+======================
+
+Balance endpoints : 
+
+SATS balance endpoint - https://github.com/dolr-ai/yral-backend-cloudflare-workers/wiki/HON-worker-APIs#balance-info-v2
+
+DOLR balance endpoint (icrc api) - check https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/db11e4171b24c5a9a204f4d5e1e2792791311c5a/ssr/src/page/src/upload/ai/token_balance.rs#L21
+
+
 ============
 
 Hit rate limit canister for status - h2jgv-ayaaa-aaaas-qbh4a-cai
@@ -75,21 +86,31 @@ pub enum VideoGenRequestStatus {
 }
 ```
 
-======================
 
-Balance endpoints : 
 
-SATS balance endpoint - https://github.com/dolr-ai/yral-backend-cloudflare-workers/wiki/HON-worker-APIs#balance-info-v2
-
-DOLR balance endpoint (icrc api) - check https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/db11e4171b24c5a9a204f4d5e1e2792791311c5a/ssr/src/page/src/upload/ai/token_balance.rs#L21
+Credits available or not: `get_rate_limit_status`
 
 
 
+https://github.com/dolr-ai/yral-common/blob/712bb43671cab28df4171f049197ebc9a66e28b7/canisters-client/did/rate_limits.did#L80
 
+Request:
+```
+get_rate_limit_status(
+    principal: Principal,
+    property: String,
+    is_registered: bool,
+```
 
-
-
-
+Response:
+```
+pub struct RateLimitStatus {
+    pub principal: Principal,
+    pub request_count: u64,
+    pub window_start: u64,
+    pub is_limited: bool,
+}
+```
 
 
 
