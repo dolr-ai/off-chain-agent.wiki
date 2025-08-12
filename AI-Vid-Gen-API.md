@@ -61,6 +61,11 @@ DOLR balance endpoint (icrc api) - check https://github.com/dolr-ai/hot-or-not-w
 
 ============
 
+# Canister
+
+## Polling
+
+
 Hit rate limit canister for status - h2jgv-ayaaa-aaaas-qbh4a-cai
 
 This needs to be polled every few secs for the status. mweb does it every 15 secs for now.
@@ -86,6 +91,7 @@ pub enum VideoGenRequestStatus {
 }
 ```
 
+## Credits available
 
 
 Credits available or not: `get_rate_limit_status`
