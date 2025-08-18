@@ -1,10 +1,10 @@
 
-Provider Prod List - https://pr-261-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/get_providers
+Provider Prod List - https://icp-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/get_providers
 
-Provider Internal List - https://pr-261-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/get_providers_all
+Provider Internal List - https://icp-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/get_providers_all
 
 
-Generation Link - https://pr-261-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/generate_video_with_identity_v2
+Generation Link - https://icp-off-chain-agent.fly.dev/swagger-ui/#/VideoGen%20V2/generate_video_with_identity_v2
 
 - Schema with values of different moddels can be checked above. Although allowed values need to be checked using VideoModel below. 
 
