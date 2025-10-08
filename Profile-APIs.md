@@ -15,7 +15,10 @@ Canister APIs : https://github.com/dolr-ai/hot-or-not-backend-canister/blob/main
 
 follow user (with notification to followee) : https://pr-293-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/user/handle_follow_user
 
+
 update profile image - https://pr-293-dolr-ai-off-chain-agent.fly.dev/swagger-ui/#/user/handle_upload_profile_image
 image_data is base64 string . needs to be cropped so that center of image if ni circle center. check https://github.com/dolr-ai/hot-or-not-web-leptos-ssr/blob/cbcdedacebdc0b496a0ca5c0a07fe6d272c36868/ssr/src/page/src/profile/edit/mod.rs#L571 for reference. 
+
+
 
 try out : https://pr-1121-dolr-ai-hot-or-not-web-leptos-ssr.fly.dev/
